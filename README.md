@@ -19,14 +19,14 @@ The study applies a three-stage methodology:
 |---|---|
 | `Suplementary Material A.xlsx` | Pruning waste estimation results (GEE) |
 | `Suplementary Material B SD Variables.xlsx` | System Dynamics model variables, equations and units |
-| `Supplementary Material C.docx` | Optimization problem formulation |
-| `Suplementary Material D.1.mdl` | Baseline Vensim model (trial allocation policy) |
+| `Supplementary Material C.docx` | Optimization problem formulation and Status Quo estimation |
+| `Suplementary Material D.1.mdl` | Iteration 1 Vensim model (trial allocation policy) |
 | `Suplementary Material D.2 .mdl` | Optimized Vensim model (optimal allocation policy) |
 | `pruning_optimization.py` | Python implementation of the SD model with Differential Evolution + Monte Carlo optimization |
 | `plot_results.py` | Script to generate the figures from the optimization results |
 | `optimal_rates_by_period.csv` | Optimal allocation rates per period (tree and grass waste to each process) |
 | `gp_by_period.csv` | Gross profit per period from the Monte Carlo runs (optimal policy) |
-| `gp_by_period_first_iteration.csv` | Gross profit per period for the first iteration (baseline reference) |
+| `gp_by_period_first_iteration.csv` | Gross profit per period for the first iteration |
 
 ## Requirements
 - **Vensim** (PLE or higher) to open the `.mdl` files. Stochastic runs require Vensim with Monte Carlo/sensitivity support.
